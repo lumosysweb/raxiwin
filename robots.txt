@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raxiwin.pages.dev/sitemap.xml

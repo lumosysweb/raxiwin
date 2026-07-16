@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420">
+  <defs>
+    <linearGradient id="svcGrad1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D5EF5"/>
+      <stop offset="100%" stop-color="#8F7BFF"/>
+    </linearGradient>
+    <linearGradient id="svcGrad2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3ED6C6"/>
+      <stop offset="100%" stop-color="#5FE6C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="420" rx="24" fill="#FBFAFF"/>
+  <rect x="60" y="60" width="200" height="150" rx="16" fill="url(#svcGrad1)"/>
+  <text x="82" y="150" font-family="Arial" font-size="40" fill="#fff">⚙</text>
+  <rect x="300" y="60" width="200" height="150" rx="16" fill="url(#svcGrad2)"/>
+  <text x="322" y="150" font-family="Arial" font-size="40" fill="#fff">☁</text>
+  <rect x="60" y="230" width="200" height="130" rx="16" fill="#FFE7A8"/>
+  <text x="82" y="310" font-family="Arial" font-size="40" fill="#7A5B00">◆</text>
+  <rect x="300" y="230" width="200" height="130" rx="16" fill="#E4E2FA"/>
+  <text x="322" y="310" font-family="Arial" font-size="40" fill="#3A2E8F">◐</text>
+</svg>

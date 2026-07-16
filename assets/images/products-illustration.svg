@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420">
+  <defs>
+    <linearGradient id="prodGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3ED6C6"/>
+      <stop offset="100%" stop-color="#6D5EF5"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="420" rx="24" fill="#F6FBFF"/>
+  <rect x="90" y="70" width="150" height="150" rx="18" fill="url(#prodGrad)"/>
+  <rect x="260" y="70" width="150" height="70" rx="14" fill="#FFE7A8"/>
+  <rect x="260" y="150" width="150" height="70" rx="14" fill="#E4E2FA"/>
+  <rect x="90" y="240" width="320" height="110" rx="18" fill="#ffffff" stroke="#E4E2FA" stroke-width="4"/>
+  <circle cx="130" cy="295" r="20" fill="url(#prodGrad)"/>
+  <rect x="165" y="280" width="200" height="12" rx="6" fill="#D8D6F5"/>
+  <rect x="165" y="302" width="140" height="10" rx="5" fill="#E4E2FA"/>
+</svg>

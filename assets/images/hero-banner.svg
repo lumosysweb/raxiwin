@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1EEFF"/>
+      <stop offset="100%" stop-color="#E4FBF7"/>
+    </linearGradient>
+    <linearGradient id="heroCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D5EF5"/>
+      <stop offset="100%" stop-color="#3ED6C6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="28" fill="url(#heroBg)"/>
+  <circle cx="500" cy="100" r="70" fill="#FFD86B" opacity="0.5"/>
+  <circle cx="90" cy="380" r="50" fill="#6D5EF5" opacity="0.15"/>
+  <rect x="120" y="140" width="400" height="230" rx="20" fill="#ffffff" opacity="0.9"/>
+  <rect x="150" y="170" width="220" height="22" rx="6" fill="url(#heroCard)"/>
+  <rect x="150" y="210" width="340" height="12" rx="6" fill="#D8D6F5"/>
+  <rect x="150" y="234" width="300" height="12" rx="6" fill="#D8D6F5"/>
+  <rect x="150" y="258" width="260" height="12" rx="6" fill="#D8D6F5"/>
+  <rect x="150" y="300" width="130" height="40" rx="10" fill="url(#heroCard)"/>
+  <text x="165" y="326" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">Raxiwin</text>
+  <path d="M420 300 L470 260 L520 290 L470 340 Z" fill="#3ED6C6" opacity="0.7"/>
+</svg>
